@@ -1,0 +1,117 @@
+comune,sigla_provincia,provincia,regione,lat,lon
+Torino,TO,Torino,Piemonte,45.067755,7.682489
+Alessandria,AL,Alessandria,Piemonte,44.834953,8.74503
+Asti,AT,Asti,Piemonte,44.826013,8.202686
+Biella,BI,Biella,Piemonte,45.566954,8.086912
+Cuneo,CN,Cuneo,Piemonte,44.45807,7.558137
+Novara,NO,Novara,Piemonte,45.58425,8.545997
+Verbania,VB,Verbano-Cusio-Ossola,Piemonte,45.937663,8.52653
+Vercelli,VC,Vercelli,Piemonte,45.555383,8.346284
+Aosta,AO,Valle d'Aosta/Vallée d'Aoste,Valle d'Aosta/Vallée d'Aoste,45.737088,7.319665
+Milano,MI,Milano,Lombardia,45.4668,9.1905
+Bergamo,BG,Bergamo,Lombardia,45.756656,9.754219
+Brescia,BS,Brescia,Lombardia,45.77958,10.425873
+Como,CO,Como,Lombardia,45.939476,9.14941
+Cremona,CR,Cremona,Lombardia,45.220864,10.037038
+Lecco,LC,Lecco,Lombardia,45.900548,9.412025
+Lodi,LO,Lodi,Lombardia,45.26131,9.491678
+Mantova,MN,Mantova,Lombardia,45.169362,10.670616
+Monza,MB,Monza e della Brianza,Lombardia,45.583442,9.273526
+Pavia,PV,Pavia,Lombardia,45.036855,9.137825
+Sondrio,SO,Sondrio,Lombardia,46.323362,10.258414
+Varese,VA,Varese,Lombardia,45.839713,8.754158
+Trento,TN,Trento,Trentino-Alto Adige/Südtirol,46.066423,11.12576
+Bolzano,BZ,Bolzano/Bozen,Trentino-Alto Adige/Südtirol,46.655942,11.229637
+Venezia,VE,Venezia,Veneto,45.437191,12.33459
+Belluno,BL,Belluno,Veneto,46.280541,12.078914
+Padova,PD,Padova,Veneto,45.407717,11.873446
+Rovigo,RO,Rovigo,Veneto,44.977206,12.27419
+Treviso,TV,Treviso,Veneto,45.806691,12.206316
+Verona,VR,Verona,Veneto,45.438496,10.992412
+Vicenza,VI,Vicenza,Veneto,45.634859,11.406354
+Trieste,TS,Trieste,Friuli-Venezia Giulia,45.650481,13.793126
+Gorizia,GO,Gorizia,Friuli-Venezia Giulia,45.944128,13.625229
+Pordenone,PN,Pordenone,Friuli-Venezia Giulia,45.95625,12.65972
+Udine,UD,Udine,Friuli-Venezia Giulia,46.063463,13.235838
+Genova,GE,Genova,Liguria,44.40726,8.933862
+Imperia,IM,Imperia,Liguria,43.958375,7.866743
+La Spezia,SP,La Spezia,Liguria,44.238366,9.691233
+Savona,SV,Savona,Liguria,44.233424,8.252573
+Bologna,BO,Bologna,Emilia-Romagna,44.493758,11.343031
+Ferrara,FE,Ferrara,Emilia-Romagna,44.766764,11.827939
+Forlì,FC,Forlì-Cesena,Emilia-Romagna,44.222728,12.041273
+Modena,MO,Modena,Emilia-Romagna,44.538473,10.935961
+Parma,PR,Parma,Emilia-Romagna,44.801368,10.328083
+Piacenza,PC,Piacenza,Emilia-Romagna,44.847635,9.666531
+Ravenna,RA,Ravenna,Emilia-Romagna,44.364061,12.059009
+Reggio nell'Emilia,RE,Reggio nell'Emilia,Emilia-Romagna,44.608664,10.594797
+Rimini,RN,Rimini,Emilia-Romagna,43.947098,12.630769
+Firenze,FI,Firenze,Toscana,43.769871,11.255576
+Arezzo,AR,Arezzo,Toscana,43.517202,11.763879
+Grosseto,GR,Grosseto,Toscana,42.77511,11.287804
+Livorno,LI,Livorno,Toscana,42.790219,10.340281
+Lucca,LU,Lucca,Toscana,44.017764,10.45443
+Massa,MS,Massa-Carrara,Toscana,44.035932,10.139552
+Pisa,PI,Pisa,Toscana,43.71594,10.401862
+Pistoia,PT,Pistoia,Toscana,43.974096,10.868708
+Prato,PO,Prato,Toscana,43.935718,11.094147
+Siena,SI,Siena,Toscana,43.167225,11.467181
+Perugia,PG,Perugia,Umbria,43.107032,12.402996
+Terni,TR,Terni,Umbria,42.653752,12.439812
+Ancona,AN,Ancona,Marche,43.48012,13.218791
+Ascoli Piceno,AP,Ascoli Piceno,Marche,42.88342,13.539593
+Fermo,FM,Fermo,Marche,43.092249,13.638768
+Macerata,MC,Macerata,Marche,43.152978,13.150882
+Pesaro,PU,Pesaro e Urbino,Marche,43.909811,12.913123
+Roma,RM,Roma,Lazio,41.89332,12.482932
+Frosinone,FR,Frosinone,Lazio,41.628259,13.576332
+Latina,LT,Latina,Lazio,41.459526,13.012591
+Rieti,RI,Rieti,Lazio,42.414736,12.885888
+Viterbo,VT,Viterbo,Lazio,42.493689,11.945068
+L'Aquila,AQ,L'Aquila,Abruzzo,42.136885,13.610341
+Chieti,CH,Chieti,Abruzzo,42.102718,14.415935
+Pescara,PE,Pescara,Abruzzo,42.310262,13.95759
+Teramo,TE,Teramo,Abruzzo,42.658118,13.699625
+Campobasso,CB,Campobasso,Molise,41.717265,14.826227
+Isernia,IS,Isernia,Molise,41.649468,14.208148
+Napoli,NA,Napoli,Campania,40.835934,14.248783
+Avellino,AV,Avellino,Campania,40.996545,15.140569
+Benevento,BN,Benevento,Campania,41.247688,14.705941
+Caserta,CE,Caserta,Campania,41.203483,14.117058
+Salerno,SA,Salerno,Campania,40.419442,15.310756
+Bari,BA,Bari,Puglia,41.125784,16.862029
+Barletta,BT,Barletta-Andria-Trani,Puglia,41.321498,16.28687
+Andria,BT,Barletta-Andria-Trani,Puglia,41.227646,16.295435
+Trani,BT,Barletta-Andria-Trani,Puglia,41.275088,16.416258
+Brindisi,BR,Brindisi,Puglia,40.636227,17.688501
+Foggia,FG,Foggia,Puglia,41.502811,15.4529
+Lecce,LE,Lecce,Puglia,40.152217,18.226063
+Taranto,TA,Taranto,Puglia,40.548816,17.08058
+Potenza,PZ,Potenza,Basilicata,40.518319,15.82096
+Matera,MT,Matera,Basilicata,40.447642,16.473574
+Catanzaro,CZ,Catanzaro,Calabria,38.82996,16.431557
+Cosenza,CS,Cosenza,Calabria,39.596685,16.333056
+Crotone,KR,Crotone,Calabria,39.187389,16.878282
+Reggio di Calabria,RC,Reggio Calabria,Calabria,38.103539,15.639756
+Vibo Valentia,VV,Vibo Valentia,Calabria,38.626656,16.098693
+Palermo,PA,Palermo,Sicilia,38.111227,13.352443
+Agrigento,AG,Agrigento,Sicilia,37.312299,13.57465
+Caltanissetta,CL,Caltanissetta,Sicilia,37.489941,14.063162
+Catania,CT,Catania,Sicilia,37.502236,15.08738
+Enna,EN,Enna,Sicilia,37.566757,14.280747
+Messina,ME,Messina,Sicilia,38.193757,15.554208
+Ragusa,RG,Ragusa,Sicilia,36.921983,14.721345
+Siracusa,SR,Siracusa,Sicilia,37.064614,15.29072
+Trapani,TP,Trapani,Sicilia,38.017432,12.515992
+Cagliari,CA,Cagliari,Sardegna,39.216953,9.112851
+Nuoro,NU,Nuoro,Sardegna,40.127683,9.342323
+Oristano,OR,Oristano,Sardegna,40.026568,8.679642
+Sassari,SS,Sassari,Sardegna,40.7778,8.921997
+Carbonia,SI,Sulcis Iglesiente,Sardegna,39.165332,8.527834
+Iglesias,SI,Sulcis Iglesiente,Sardegna,39.31254,8.534111
+Sanluri,VS,Medio Campidano,Sardegna,39.562642,8.898636
+Villacidro,VS,Medio Campidano,Sardegna,39.456992,8.736722
+Lanusei,OG,Ogliastra,Sardegna,39.87857,9.541077
+Tortoli,OG,Ogliastra,Sardegna,39.926604,9.659155
+Olbia,OT,Gallura Nord-Est Sardegna,Sardegna,40.923266,9.502744
+Tempio Pausania,OT,Gallura Nord-Est Sardegna,Sardegna,40.897382,9.103516
